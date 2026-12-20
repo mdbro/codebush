@@ -1,6 +1,6 @@
 # CodeBush
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 A native Rust source explorer built for an **RTX 5090** workstation. The default view projects a fixed reference graph in **12 spatial dimensions** onto a 2D canvas. All **66 coordinate planes** are available, with orthogonal rotations, source panels, directed links, and a test toggle. Use the **Tree view / 12D view** button beside the logo to switch instantly in the same window. `--tree` chooses the directory atlas at startup.
 
