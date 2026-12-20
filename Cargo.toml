@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "A GPU-resident source atlas and 12D reference explorer for the RTX 5090"
 repository = "https://github.com/mdbro/codebush"
-license = "MIT"
+license-file = "LICENSE"
 
 [dependencies]
 anyhow = "1"

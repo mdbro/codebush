@@ -1,5 +1,7 @@
 # CodeBush
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A native Rust source explorer built for an **RTX 5090** workstation. The default view projects a fixed reference graph in **12 spatial dimensions** onto a 2D canvas. All **66 coordinate planes** are available, with orthogonal rotations, source panels, directed links, and a test toggle. Use the **Tree view / 12D view** button beside the logo to switch instantly in the same window. `--tree` chooses the directory atlas at startup.
 
 Previously named Codetree. Historical validation reports retain that name and their original evidence paths.
@@ -80,4 +82,14 @@ GPU timestamps measure execution; completion and deadline timings include submis
 
 On the original workstation, the source lives at `~/codebush`; `~/codetree` is a compatibility alias. The local `target` symlink and Windows toolchain caches reuse storage under `D:\Codetree`, while new executables and evidence use `D:\CodeBush`. Build artifacts, local evidence, and the supplied reference video are excluded from the repository. Historical reports reference local evidence that is not included in a clone.
 
-Libraries include [wgpu 29](https://docs.rs/wgpu/29.0.4/wgpu/), [winit](https://docs.rs/winit/0.30.13/winit/), [syn](https://docs.rs/syn/), and [fontdue](https://docs.rs/fontdue/0.9.4/fontdue/). Font attribution is in `assets/FONT-LICENSE.txt`.
+Libraries include [wgpu 29](https://docs.rs/wgpu/29.0.4/wgpu/), [winit](https://docs.rs/winit/0.30.13/winit/), [syn](https://docs.rs/syn/), and [fontdue](https://docs.rs/fontdue/0.9.4/fontdue/).
+
+## License
+
+The original CodeBush code, documentation and assets by mdbro are available under
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE). This source-available license excludes
+Anthropic and the other parties defined in Section 2. Earlier MIT grants remain in effect.
+
+The embedded DejaVu fonts (`assets/Code.ttf` and `assets/Interface.ttf`) retain their
+[own license](assets/FONT-LICENSE.txt). Include that notice when distributing the fonts,
+including in the compiled application. Dependencies retain their respective licenses.
